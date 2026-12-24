@@ -59,5 +59,3 @@ Explore sophisticated agentic architectures and orchestration patterns.
 ## 🎯 Objective
 
 The goal of this repository is to develop practical expertise in building agentic AI applications, understanding workflow orchestration, and implementing reliable AI agents through structured learning and hands-on experimentation.
-
-**Learning by building. Exploring Agentic AI one notebook at a time.**
